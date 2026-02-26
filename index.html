@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Modern Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/d7f0bd436b.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="app">
+      <!-- Header -->
+      <header>
+        <h1>Student Dashboard</h1>
+        <button id="themeToggle" class="theme-toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+      </header>
+
+      <!-- Counter Section -->
+      <section class="card counter-card">
+        <h2>Counter</h2>
+        <div class="counter-display" id="counter">0</div>
+        <div class="counter-buttons">
+          <button id="decrease">-</button>
+          <button id="reset">Reset</button>
+          <button id="increase">+</button>
+        </div>
+      </section>
+
+      <!-- Users Section -->
+      <section class="card">
+        <h2>Users</h2>
+        <button id="loadUsers" class="load-btn">Load Users</button>
+        <div id="usersContainer" class="users-container"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
