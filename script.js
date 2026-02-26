@@ -12,8 +12,10 @@ increaseBtn.addEventListener('click', () => {
 });
 
 decreaseBtn.addEventListener('click', () => {
-  count--;
-  counterDisplay.textContent = count;
+  if (count > 0) {
+    count--;
+    counterDisplay.textContent = count;
+  }
 });
 
 resetBtn.addEventListener('click', () => {
